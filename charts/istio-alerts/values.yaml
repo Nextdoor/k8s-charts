@@ -37,6 +37,13 @@ serviceRules:
     # is 0.05% error rate, i.e 99.95% reliability.
     threshold: 0.0005
 
+    # -- (int) Also require at least this many 5xxs in `minErrorsWindow`, so
+    # a few 5xxs on a low-traffic service do not fire. Unset disables it.
+    minErrors:
+
+    # -- Window for counting `minErrors`.
+    minErrorsWindow: 10m
+
     # -- Severity of the 5xx monitor
     severity: critical
 
