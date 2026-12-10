@@ -5219,6 +5219,27 @@ entries:
   simple-app:
   - apiVersion: v2
     appVersion: latest
+    created: "2026-12-10T18:13:38.13771121Z"
+    dependencies:
+    - condition: istio-alerts.enabled
+      name: istio-alerts
+      repository: https://k8s-charts.nextdoor.com
+      version: 0.6.0
+    - name: nd-common
+      repository: file://../nd-common
+      version: 0.5.9
+    description: Default Microservice Helm Chart
+    digest: 7caf3653bb86926c3f877bfbc3359b8e14877a4d552e24afba2e4b027ff191d3
+    maintainers:
+    - email: matt@nextdoor.com
+      name: diranged
+    name: simple-app
+    type: application
+    urls:
+    - https://github.com/Nextdoor/k8s-charts/releases/download/simple-app-1.19.0/simple-app-1.19.0.tgz
+    version: 1.19.0
+  - apiVersion: v2
+    appVersion: latest
     created: "2026-11-05T19:50:16.151345679Z"
     dependencies:
     - condition: istio-alerts.enabled
@@ -10358,4 +10379,4 @@ entries:
     urls:
     - https://github.com/Nextdoor/k8s-charts/releases/download/stateful-app-0.0.1/stateful-app-0.0.1.tgz
     version: 0.0.1
-generated: "2026-12-10T18:12:59.008739834Z"
+generated: "2026-12-10T18:13:38.139764371Z"
