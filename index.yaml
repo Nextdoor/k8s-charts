@@ -1862,6 +1862,20 @@ entries:
     version: 0.3.0
   istio-alerts:
   - apiVersion: v2
+    created: "2026-12-10T18:12:59.008120514Z"
+    description: A Helm chart that provisions a series of alerts for istio VirtualServices
+    digest: 1540505f5eb90f171ac4345c81ce3f617267dc3824aedc0dc3b00d2298bb5a2c
+    maintainers:
+    - email: matt@nextdoor.com
+      name: diranged
+    - email: akennedy@nextdoor.com
+      name: laikan57
+    name: istio-alerts
+    type: application
+    urls:
+    - https://github.com/Nextdoor/k8s-charts/releases/download/istio-alerts-0.6.0/istio-alerts-0.6.0.tgz
+    version: 0.6.0
+  - apiVersion: v2
     created: "2026-04-28T19:54:46.365600843Z"
     description: A Helm chart that provisions a series of alerts for istio VirtualServices
     digest: 462e730f6779d7d9ac991c8ab904a20b809a46a6ca68f66222d76e03cf03a639
@@ -10344,4 +10358,4 @@ entries:
     urls:
     - https://github.com/Nextdoor/k8s-charts/releases/download/stateful-app-0.0.1/stateful-app-0.0.1.tgz
     version: 0.0.1
-generated: "2026-11-05T19:50:16.152115791Z"
+generated: "2026-12-10T18:12:59.008739834Z"
