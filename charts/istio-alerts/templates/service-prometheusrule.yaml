@@ -38,6 +38,16 @@ spec:
           }[5m])
         )
           > {{ .threshold }}
+        {{- if .minErrors }}
+        and
+        sum by ({{- $http5XXMonitorGroupingLabelString -}}) (
+          increase(istio_requests_total{
+            response_code=~"5.*",
+            {{- $destinationServiceSelectorForIstioMetrics -}}
+          }[{{ .minErrorsWindow }}])
+        )
+          >= {{ .minErrors }}
+        {{- end }}
       for: {{ .for }}
       labels:
         severity: {{ .severity }}
