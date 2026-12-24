@@ -1,6 +1,6 @@
 # istio-alerts
 
-![Version: 0.6.0](https://img.shields.io/badge/Version-0.6.0-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
+![Version: 0.6.1](https://img.shields.io/badge/Version-0.6.1-informational?style=flat-square) ![Type: application](https://img.shields.io/badge/Type-application-informational?style=flat-square)
 
 A Helm chart that provisions a series of alerts for istio VirtualServices
 
@@ -33,7 +33,7 @@ if the destinationServiceSelector is actually selecting series for a service tha
 
 ### 0.2.x
 
-**BREAKING: http5XXMonitor now calculcates the 5XX error rate for each client**
+**BREAKING: http5XXMonitor now calculates the 5XX error rate for each client**
 source workload using the `source_workload` label, and will alert if any
 `source_workload`'s error rate exceeds the specified `threshold`.
 

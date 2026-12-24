@@ -12,13 +12,13 @@ repository. Read this!**
 This repository is public - internet-facing. We use this repository purely to
 keep reusable "components" available to developers to make their Helm lives
 easier. The components in this repository are intended to be completely general
-purpose and reusable, and should be testable entirely without any privilged
+purpose and reusable, and should be testable entirely without any privileged
 access.
 
 ## Repository Setup
 
 The repository metadata and artifacts are hosted by Github. All the data here
-is publically accessible to make development easy. Also, it makes testing these
+is publicly accessible to make development easy. Also, it makes testing these
 charts easier (see comments below around testing).
 
     $ helm repo add nextdoor https://k8s-charts.nextdoor.com/
@@ -134,7 +134,7 @@ maintainers:
 
 All Charts will automatically be run through the [Helm Chart Testing][ct_tool]
 tool as part of the CI process. You must be able to mock out the
-Nextdoor-specific settings (like ECR images for example) with publically
+Nextdoor-specific settings (like ECR images for example) with publicly
 available components because the CI process takes place in Github Actions. 
 
 *This is an intentional decision - it makes it impossible to ship a chart to

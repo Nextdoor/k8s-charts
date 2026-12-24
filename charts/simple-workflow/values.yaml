@@ -31,7 +31,7 @@ workflow:
   # -- (`bool`) If true, argo workflow will emit metrics
   enabledMetrics: false
 
-  # -- (`map`) custom prometheus metrics emited by Argo Workflow
+  # -- (`map`) custom prometheus metrics emitted by Argo Workflow
   metrics: {}
 
 # -- (`Map`) Map of environment variables to plaintext secrets or KMS encrypted secrets.
