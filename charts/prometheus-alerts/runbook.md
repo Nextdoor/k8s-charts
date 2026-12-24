@@ -35,7 +35,7 @@ but its running at `22m`... so its pretty close to its actual limits. It's
 resource limits should likely be adjusted.
 
 By default, our charts use a low value (5%) because the consequences of hitting
-the CPU throttling limit are insidious: CPU throttling can cause noticably high
+the CPU throttling limit are insidious: CPU throttling can cause noticeably high
 latency in some applications, while different types of workloads may feel
 absolutely no serious effects but fire useless alerts. Because of these
 differences, the `CPUThrottlingHigh` threshold can be configured by any
@@ -43,7 +43,7 @@ application that used the charts in this repository.
 
 ## KubeQuotaAlmostFull
 
-This alert telling you that the resources requested by all of the `Pods` in
+This alert tells you that the resources requested by all of the `Pods` in
 your `Namespace` are close to the `Quota` limits that have been assigned. You
 can inspect any quotas or limits placed on your `Namespace` like this:
 
@@ -175,7 +175,7 @@ container that is repeatedly OOMKilled because its memory limit is too low for
 its workload.
 
 Follow the instructions in the
-(k8s repo wiki)[https://github.com/Nextdoor/k8s/wiki#remote-cluster-access] to
+[k8s repo wiki](https://github.com/Nextdoor/k8s/wiki#remote-cluster-access) to
 log into the relevant cluster and namespace, then:
 
 1. `kubectl describe pod <podname>` - the container's `Last State` shows the
@@ -206,10 +206,10 @@ Two things follow from that, and both are expected behaviour rather than a bug:
 
 ## Alert Name: `KubePodNotReady`
 
-This alert indicates that a pod has has been in the pending or unknown state 
+This alert indicates that a pod has been in the pending or unknown state 
 for 15 minutes. Investigating the pod state and the events for the pod should
 help you determine the root cause of the issue. Follow the instructions in the
-(k8s repo wiki)[https://github.com/Nextdoor/k8s/wiki#remote-cluster-access] to log
+[k8s repo wiki](https://github.com/Nextdoor/k8s/wiki#remote-cluster-access) to log
 into the relevant cluster and namespace, and use the `kubectl describe pod <podname>`
 to see the status of the pod and any events related to it. The pod logs may also 
 provide hints as to what may be going wrong.
@@ -224,7 +224,7 @@ notify you of the misconfiguration. Read the alert description to see exactly
 which selector is having an issue. Also note that you need to collect the
 metrics that this alert uses. For instance, to test pod selectors, we use the
 `kube_pod_info` metric. If you do not collect this metric, this alert will
-continiously fire.
+continuously fire.
 
 ## Alert Name: `KubeJobFailed`
 

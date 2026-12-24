@@ -7,13 +7,13 @@ returned to investigate this alarm. A breakdown of responses by status code
 can be found in grafana on the "Istio Service Dashboard". Be sure to navigate
 to the grafana deployment for the correct EKS cluster and select the relevant
 service. Many services have custom dashboards in DataDog as well which may help
-investigate this alert further, and most service also produce logs of requests
+investigate this alert further, and most services also produce logs of requests
 which may provide more context into what errors are being returned and why.
 
 Can check trends/graph by:
 
 1. Going to your Grafana instance and navigating to the `Explore` tab.
-2. Making sure you're using the `Promotheus` data source (not `Loki`), and choosing `Code` instead of `Builder` in the upper right.
+2. Making sure you're using the `Prometheus` data source (not `Loki`), and choosing `Code` instead of `Builder` in the upper right.
 3. Entering the following Prometheus query (replace `cluster` and `destination_service_namespace`):
 
 ```
@@ -111,4 +111,4 @@ notify you of the misconfiguration. Read the alert description to see exactly
 which selector is having an issue. Also note that you need to collect the
 metrics that this alert uses. For instance, to test pod selectors, we use the
 `kube_pod_info` metric. If you do not collect this metric, this alert will
-continiously fire.
+continuously fire.
